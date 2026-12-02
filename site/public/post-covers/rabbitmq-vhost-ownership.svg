@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-labelledby="title description">
+  <title id="title">RabbitMQ 가상 호스트를 유지하며 관리 주체를 이전한다</title>
+  <desc id="description">기존 가상 호스트를 확인하고, 공통 배포 경로에서 서비스별 배포 경로로 관리 설정을 옮긴 뒤 네 종류의 리소스가 같은 가상 호스트를 가리키는지 확인한다.</desc>
+  <rect width="1200" height="630" fill="#121b2b" />
+  <g font-family="Pretendard, 'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif" text-anchor="middle">
+    <text x="600" y="123" fill="#fff5ed" font-size="42" font-weight="700">가상 호스트를 유지하는 관리 이전</text>
+    <rect x="124" y="190" width="277" height="142" rx="18" fill="#23324b" stroke="#829cc1" stroke-width="2" />
+    <rect x="462" y="190" width="276" height="142" rx="18" fill="#23324b" stroke="#829cc1" stroke-width="2" />
+    <rect x="799" y="190" width="277" height="142" rx="18" fill="#23324b" stroke="#829cc1" stroke-width="2" />
+    <g fill="#fff5ed" font-size="29" font-weight="700">
+      <text x="262" y="249">기존 대상 확인</text>
+      <text x="600" y="249">관리 설정 이전</text>
+      <text x="937" y="249">리소스 참조 확인</text>
+    </g>
+    <g fill="#c7d6ef" font-size="22">
+      <text x="262" y="290">브로커와 가상 호스트</text>
+      <text x="600" y="290">서비스별 배포 경로</text>
+      <text x="937" y="290">spec.vhost 대조</text>
+    </g>
+    <path d="M413 261h33m-10-9 10 9-10 9m314-9h33m-10-9 10 9-10 9" fill="none" stroke="#ffae75" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M262 332v72m675-72v72" fill="none" stroke="#ffae75" stroke-width="2" stroke-dasharray="7 6" />
+    <rect x="124" y="404" width="952" height="143" rx="18" fill="#362725" stroke="#ffae75" stroke-width="2" />
+    <text x="600" y="463" fill="#ffbc91" font-size="32" font-weight="700">같은 RabbitMQ 가상 호스트를 사용한다</text>
+    <text x="600" y="509" fill="#fff5ed" font-size="24">Exchange · Queue · Binding · Policy</text>
+  </g>
+</svg>

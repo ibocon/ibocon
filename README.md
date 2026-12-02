@@ -116,11 +116,11 @@
 
 ## 📝 최근 엔지니어링 노트 (Recent Notes)
 <!-- BLOG-POST-LIST:START -->
+- [Flux 이미지 자동화가 멈춘 지점을 Git 푸시까지 추적한다](https://blog.botanicsoft.com/flux-image-automation-write/)
+- [인프라 정리에서 검토한 변경만 적용하는 흐름을 설계한다](https://blog.botanicsoft.com/infrastructure-plan-apply/)
+- [RabbitMQ 가상 호스트를 유지하며 관리 주체를 옮긴다](https://blog.botanicsoft.com/rabbitmq-vhost-ownership/)
 - [Peony를 모노레포에서 서비스별 저장소로 나눈 이유](https://blog.botanicsoft.com/peony-monorepo-split-fifteen-services/)
 - [Postfix 오픈 릴레이를 막는 4가지 경계](https://blog.botanicsoft.com/kubernetes-alertmanager-postfix-open-relay/)
-- [Rich Domain Model로 불변식을 지키는 설계 원칙](https://blog.botanicsoft.com/clean-architecture-rich-domain/)
-- [Microsoft .NET 레퍼런스 저장소 한눈에 보기](https://blog.botanicsoft.com/dotnet-reference-projects/)
-- [Blazor 개발 환경을 구성하는 방법: Webpack과 TypeScript](https://blog.botanicsoft.com/blazor-webassembly-webpack-typescript-sass-setup/)
 <!-- BLOG-POST-LIST:END -->
 
 ---

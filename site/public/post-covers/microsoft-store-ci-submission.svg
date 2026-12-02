@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-labelledby="title description">
+  <title id="title">MSIX에서 Microsoft Store 제출까지</title>
+  <desc id="description">MSIX 생성, Store CLI 설정, 제출 생성 요청을 왼쪽에서 오른쪽으로 연결한다.</desc>
+  <rect x="124" y="68" width="952" height="494" rx="36" fill="#122038"/>
+  <text x="600" y="175" text-anchor="middle" fill="#f0f6ff" font-family="Segoe UI, Malgun Gothic, sans-serif" font-size="52" font-weight="700">Microsoft Store 제출</text>
+  <rect x="162" y="228" width="258" height="253" rx="22" fill="#1e3656"/>
+  <rect x="471" y="228" width="258" height="253" rx="22" fill="#1e3656"/>
+  <rect x="780" y="228" width="258" height="253" rx="22" fill="#134b47"/>
+  <g fill="none" stroke="#85dfcb" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M430 355h30m-10-10 10 10-10 10m289-10h30m-10-10 10 10-10 10"/>
+    <path d="m291 275 43 22v46l-43 22-43-22v-46zm-43 22 43 22 43-22m-43 22v46m-22-79 43 22"/>
+    <rect x="547" y="282" width="106" height="76" rx="9"/>
+    <path d="m567 305 13 13-13 13m27 0h29"/>
+    <path d="M877 275h48l17 17v73h-65zm48 0v17h17m-49 28h32m-32 18h22"/>
+  </g>
+  <g fill="#f0f6ff" text-anchor="middle" font-family="Segoe UI, Malgun Gothic, sans-serif" font-size="32" font-weight="700">
+    <text x="291" y="429">MSIX 생성</text>
+    <text x="600" y="429">Store CLI 설정</text>
+    <text x="909" y="429">제출 생성 요청</text>
+  </g>
+</svg>

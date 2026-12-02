@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-labelledby="title">
+  <title id="title">Harbor 정리 후보를 확인하고 대조한 뒤 태그를 삭제하는 흐름</title>
+  <rect x="125" y="75" width="950" height="480" rx="42" fill="#102233"/>
+  <text x="172" y="169" fill="#f0f7ff" font-family="sans-serif" font-size="42" font-weight="700">Harbor 태그 정리</text>
+  <g fill="#1b354b" stroke="#6387a3" stroke-width="2">
+    <rect x="172" y="228" width="224" height="252" rx="24"/>
+    <rect x="488" y="228" width="224" height="252" rx="24"/>
+    <rect x="804" y="228" width="224" height="252" rx="24"/>
+  </g>
+  <g fill="none" stroke="#82e3cd" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M418 354h46m-13-13 13 13-13 13m283-13h46m-13-13 13 13-13 13"/>
+    <path d="M250 279h68v81h-68z M268 302h32m-32 18h32m-32 18h20"/>
+    <path d="M566 298h68m-68 43h68m-49-55v24m33 19v24"/>
+    <path d="M882 321l23 23 45-53"/>
+  </g>
+  <g fill="#f0f7ff" font-family="sans-serif" font-size="27" font-weight="600" text-anchor="middle">
+    <text x="284" y="414">후보 확인</text>
+    <text x="600" y="414">현재 상태 대조</text>
+    <text x="916" y="414">태그 삭제</text>
+  </g>
+  <g fill="#abccd9" font-family="monospace" font-size="18" text-anchor="middle">
+    <text x="284" y="448">plan</text>
+    <text x="600" y="448">apply</text>
+    <text x="916" y="448">apply</text>
+  </g>
+</svg>

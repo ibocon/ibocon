@@ -6,7 +6,7 @@ import { compareSearchRelevance, getSearchScore, isPostVisible, matchesSearch, t
 const entry: PostFilterEntry = {
   title: 'Clean Architecture와 Rich Domain Model 실전 적용 원칙',
   description: '빈혈 도메인 모델을 탈피하고 불변식 캡슐화와 Result 패턴으로 테스트 가능한 백엔드를 구축하는 방법',
-  tags: ['dotnet', 'clean-architecture', 'ddd'],
+  tags: ['dotnet', 'architecture', 'ddd'],
 };
 
 describe('Blog post search filter', () => {
