@@ -8,6 +8,7 @@
   { "file": "browser-rendering-parse.md", "title": "브라우저 렌더링 1: HTML을 파싱하는 과정" },
   { "file": "browser-rendering-style.md", "title": "브라우저 렌더링 2: 스타일을 계산하는 과정" },
   { "file": "clean-architecture-rich-domain.md", "title": "Rich Domain Model로 불변식을 지키는 설계 원칙" },
+  { "file": "desktop-oidc-loopback.md", "title": "데스크톱 앱이 브라우저 로그인을 이어받는 원리를 설명한다" },
   { "file": "csharp-async-programming.md", "title": "비동기 코드의 흐름을 이해하는 방법: C#" },
   { "file": "csharp-attributes.md", "title": "메타데이터를 코드에 연결하는 방법: C# Attributes" },
   { "file": "csharp-code-documentation.md", "title": "코드 의도를 문서로 남기는 방법: C# XML 주석" },
