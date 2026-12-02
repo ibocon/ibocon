@@ -7,6 +7,20 @@
   ],
   "terms": [
     {
+      "id": "image-tag",
+      "term": "이미지 태그",
+      "category": "tooling",
+      "definition": "레지스트리의 이미지에 붙이는 이름이다. 레지스트리 정책에 따라 같은 이름을 다른 이미지에 연결할 수 있다.",
+      "forbidden": []
+    },
+    {
+      "id": "image-digest",
+      "term": "이미지 다이제스트",
+      "category": "tooling",
+      "definition": "이미지 매니페스트나 이미지 인덱스의 내용을 해시한 식별자다. 태그가 바뀌어도 같은 다이제스트는 같은 대상을 가리킨다.",
+      "forbidden": []
+    },
+    {
       "id": "domain-layer",
       "term": "Domain 레이어",
       "category": "layer",
