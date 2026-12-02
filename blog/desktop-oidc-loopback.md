@@ -2,7 +2,7 @@
 title: "데스크톱 앱이 브라우저 로그인을 이어받는 원리를 설명한다"
 description: "시스템 브라우저에서 끝난 로그인을 데스크톱 앱이 이어받는 과정을 따라간다. 로컬 주소로 인가 코드를 돌려받고 토큰으로 교환하는 원리와, 포트 충돌이나 교환 실패를 구분하는 기준을 설명한다."
 pubDate: 2026-12-02
-tags: ["oidc", "keycloak", "security"]
+tags: ["architecture", "security"]
 authoringVersion: 1
 audience: "topic-new-developer"
 articleType: "concept"

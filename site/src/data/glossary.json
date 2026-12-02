@@ -144,7 +144,7 @@
       "term": "PKCE",
       "category": "tooling",
       "definition": "인가 요청 때 보낸 챌린지와 코드 교환 때 제출한 검증값을 대조해 인가 코드 교환을 보호하는 방식이다.",
-      "forbidden": []
+      "forbidden": ["픽시"]
     }
   ]
 }
