@@ -2,7 +2,7 @@
 title: "staging에서는 태그를 갱신하고 production에서는 이미지를 고정한다"
 description: "staging의 태그 갱신과 production의 이미지 다이제스트 고정이 각각 무엇을 보장하는지 설명한다. Flux와 Kustomize 예시를 비교하고, 검증한 이미지가 운영 설정에 들어갔는지 확인하는 기준을 제시한다."
 pubDate: 2026-12-02
-tags: ["kubernetes", "gitops", "flux"]
+tags: ["kubernetes"]
 authoringVersion: 1
 audience: "topic-new-developer"
 articleType: "concept"
