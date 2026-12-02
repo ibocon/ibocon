@@ -102,6 +102,7 @@ describe('Astro Blog Static Build Verification', () => {
     // Then
     expect(route).toContain('pre[data-language="mermaid"]');
     expect(route).toContain("definition: block.textContent?.trim() ?? ''");
+    expect(route).toContain('.filter(({ definition }) => definition.length > 0)');
     expect(route).toContain('block.textContent = definition;');
     expect(route).toContain("block.classList.add('mermaid');");
     expect(route).toContain('await mermaid.run({ nodes: mermaidBlocks.map(({ block }) => block) });');
