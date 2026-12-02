@@ -126,6 +126,13 @@
       "forbidden": ["시크릿", "쿠버네티스 시크릿"]
     },
     {
+      "id": "rabbitmq-virtual-host",
+      "term": "가상 호스트",
+      "category": "tooling",
+      "definition": "RabbitMQ에서 큐, 교환기, 바인딩, 정책과 사용자 권한을 나누는 논리적 경계다.",
+      "forbidden": ["가상호스트", "버추얼 호스트"]
+    },
+    {
       "id": "orm",
       "term": "ORM",
       "category": "tooling",

@@ -5,6 +5,9 @@ import sitemap from '@astrojs/sitemap';
 export default defineConfig({
   site: 'https://blog.botanicsoft.com',
   output: 'static',
+  redirects: {
+    '/tags/clean-architecture/': '/tags/architecture/',
+  },
   build: {
     inlineStylesheets: 'never',
   },

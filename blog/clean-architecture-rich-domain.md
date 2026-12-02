@@ -2,7 +2,7 @@
 title: "Rich Domain Model로 불변식을 지키는 설계 원칙"
 description: "비즈니스 규칙이 서비스에 흩어지면 불변식 검증을 빠뜨리기 쉽습니다. 생성 시점 검증, 상태 전이 메서드, Result 패턴으로 규칙을 엔티티에 모으는 방법을 Orchid.Core의 실제 코드로 확인합니다."
 pubDate: 2026-10-15
-tags: ["dotnet", "csharp", "clean-architecture", "ddd"]
+tags: ["dotnet", "csharp", "architecture", "ddd"]
 source: "tistory"
 authoringVersion: 1
 audience: "topic-new-developer"
