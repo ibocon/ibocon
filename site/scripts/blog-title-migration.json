@@ -69,6 +69,7 @@
   { "file": "solid-open-closed.md", "title": "SOLID 개방 폐쇄 원칙을 적용하는 방법: OCP" },
   { "file": "solid-principles-overview.md", "title": "SOLID 원칙으로 설계를 판단하는 방법: 다섯 가지 기준" },
   { "file": "solid-single-responsibility.md", "title": "SOLID 단일 책임 원칙을 적용하는 방법: SRP" },
+  { "file": "service-contract-ownership.md", "title": "공유 계약을 서비스별 클라이언트로 옮긴다" },
   { "file": "spring-bean.md", "title": "Spring Bean의 역할을 이해하는 방법: 객체 관리" },
   { "file": "spring-container.md", "title": "Spring 컨테이너를 이해하는 방법: 의존성 관리" },
   { "file": "spring-dispatcher-servlet-request-handling.md", "title": "Spring 요청 처리 흐름을 이해하는 방법: DispatcherServlet" },
