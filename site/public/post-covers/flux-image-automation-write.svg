@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Flux 이미지 자동화의 세 단계</title>
+  <desc id="desc">이미지 선택에서 배포 설정 변경을 거쳐 원격 Git 푸시로 이어진다. Git 푸시 단계에는 쓰기 권한이 필요하다.</desc>
+  <rect width="1200" height="630" fill="#101b2d"/>
+  <g font-family="Malgun Gothic, Apple SD Gothic Neo, sans-serif">
+    <text x="132" y="146" fill="#9cbed5" font-size="27" font-weight="600">FLUX 이미지 자동화</text>
+    <text x="132" y="213" fill="#f3f7fc" font-size="48" font-weight="700">새 이미지가 Git에 기록되기까지</text>
+    <rect x="132" y="277" width="270" height="240" rx="24" fill="#1b304a"/>
+    <rect x="464" y="277" width="270" height="240" rx="24" fill="#1b304a"/>
+    <rect x="796" y="277" width="270" height="240" rx="24" fill="#503b24" stroke="#ffcc80" stroke-width="3"/>
+    <g fill="none" stroke="#a8d5e5" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M241 337 L267 322 L293 337 V368 L267 383 L241 368 Z M241 337 L267 352 L293 337 M267 352 V383"/>
+      <path d="M583 322 H609 L623 336 V382 H575 V322 Z M609 322 V336 H623 M586 350 H612 M586 364 H612"/>
+      <path d="M416 392 H448 M437 381 L448 392 L437 403 M748 392 H780 M769 381 L780 392 L769 403"/>
+    </g>
+    <path d="M910 348 H952 V382 H910 Z M918 348 V335 A13 13 0 0 1 944 335 V348 M931 362 V369" fill="none" stroke="#ffcc80" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <g text-anchor="middle">
+      <text x="267" y="436" fill="#f3f7fc" font-size="32" font-weight="700">이미지 선택</text>
+      <text x="599" y="436" fill="#f3f7fc" font-size="32" font-weight="700">배포 설정 변경</text>
+      <text x="931" y="436" fill="#fff4df" font-size="32" font-weight="700">Git 푸시</text>
+      <text x="267" y="480" fill="#bad4e6" font-size="23">정책이 태그를 고른다</text>
+      <text x="599" y="480" fill="#bad4e6" font-size="23">새 태그를 커밋한다</text>
+      <text x="931" y="480" fill="#ffcc80" font-size="23">쓰기 권한이 필요하다</text>
+    </g>
+  </g>
+</svg>
