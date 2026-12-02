@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">공유 계약에서 서비스별 클라이언트로</title>
+  <desc id="desc">공유 패키지에 있던 상품 계약과 사용자 계약이 각 서비스의 클라이언트로 이동한다.</desc>
+  <rect x="125" y="68" width="950" height="494" rx="32" fill="#102438"/>
+  <g font-family="system-ui, 'Malgun Gothic', sans-serif">
+    <text x="600" y="158" fill="#f2f7fc" font-size="48" font-weight="700" text-anchor="middle">계약을 서비스별로 옮긴다</text>
+    <rect x="181" y="274" width="318" height="172" rx="20" fill="#203c53"/>
+    <text x="340" y="347" fill="#f2f7fc" font-size="37" font-weight="700" text-anchor="middle">공유 패키지</text>
+    <text x="340" y="396" fill="#cbdaea" font-size="30" text-anchor="middle">상품 · 사용자 계약</text>
+    <path d="M499 360H579V277H659 M579 360V443H659 M643 263L659 277L643 291 M643 429L659 443L643 457" fill="none" stroke="#80d8d0" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="679" y="219" width="340" height="116" rx="20" fill="#204a52"/>
+    <rect x="679" y="385" width="340" height="116" rx="20" fill="#204a52"/>
+    <text x="849" y="289" fill="#e0faf5" font-size="36" font-weight="700" text-anchor="middle">Product 클라이언트</text>
+    <text x="849" y="455" fill="#e0faf5" font-size="36" font-weight="700" text-anchor="middle">User 클라이언트</text>
+  </g>
+</svg>

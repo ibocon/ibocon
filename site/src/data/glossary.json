@@ -7,6 +7,13 @@
   ],
   "terms": [
     {
+      "id": "service-contract",
+      "term": "서비스 계약",
+      "category": "domain",
+      "definition": "서비스와 소비자가 요청과 응답을 주고받을 때 따르는 데이터 형식과 규칙이다.",
+      "forbidden": ["서비스 컨트랙트"]
+    },
+    {
       "id": "domain-layer",
       "term": "Domain 레이어",
       "category": "layer",
