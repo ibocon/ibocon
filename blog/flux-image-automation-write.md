@@ -2,7 +2,7 @@
 title: "Flux 이미지 자동화가 멈춘 지점을 Git 푸시까지 추적한다"
 description: "새 이미지가 선택됐는데 Git 저장소의 배포 설정이 그대로일 때, Flux 상태와 로그로 실패 단계를 좁힌다. 자동화가 사용하는 GitHub 배포 키의 쓰기 권한을 확인하고 원격 커밋으로 복구를 검증한다."
 pubDate: 2026-12-02
-tags: ["flux", "gitops", "kubernetes"]
+tags: ["kubernetes"]
 authoringVersion: 1
 audience: "topic-new-developer"
 articleType: "incident"
