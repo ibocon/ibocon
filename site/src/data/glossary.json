@@ -168,6 +168,20 @@
       "forbidden": ["온프레미스 인프라", "On-Prem", "On-Premise", "On-Premises", "온프렘"]
     },
     {
+      "id": "msix",
+      "term": "MSIX",
+      "category": "tooling",
+      "definition": "Windows 앱의 설치 파일과 앱 정보를 묶는 패키지 형식이다.",
+      "forbidden": ["엠에스아이엑스"]
+    },
+    {
+      "id": "microsoft-store-developer-cli",
+      "term": "Microsoft Store Developer CLI",
+      "category": "tooling",
+      "definition": "패키지 업로드와 제출 상태 조회 등 Microsoft Store의 Partner Center 작업을 명령줄에서 수행하는 도구다.",
+      "forbidden": ["MS Store Developer CLI", "MS 스토어 개발자 CLI"]
+    },
+    {
       "id": "loopback-redirect",
       "term": "루프백 리디렉션",
       "category": "tooling",
