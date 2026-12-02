@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-labelledby="title description">
+  <title id="title">Windows 창의 DPI 인식을 확인한다</title>
+  <desc id="description">매니페스트의 PerMonitorV2 선언을 확인한 뒤 창을 배율 100%와 150% 모니터 사이에서 옮겨 표시와 입력을 비교한다.</desc>
+  <rect width="1200" height="630" fill="#101827" />
+  <g font-family="'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif" text-anchor="middle">
+    <rect x="330" y="83" width="540" height="145" rx="20" fill="#192a42" stroke="#64a9ff" stroke-width="3" />
+    <text x="600" y="136" font-size="28" fill="#c6defb">매니페스트의 DPI 인식 선언</text>
+    <text x="600" y="190" font-size="42" font-weight="700" fill="#f4f8ff">PerMonitorV2</text>
+    <path d="M600 244v48m-9-9 9 9 9-9" fill="none" stroke="#64a9ff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+
+    <rect x="135" y="320" width="325" height="166" rx="16" fill="#192a42" stroke="#64a9ff" stroke-width="3" />
+    <rect x="253" y="368" width="89" height="59" rx="7" fill="#285788" stroke="#8ac6ff" stroke-width="2" />
+    <path d="M253 384h89M268 400h45m-45 12h26" fill="none" stroke="#d9ebff" stroke-width="3" stroke-linecap="round" />
+    <path d="M297 486v44m-44 0h89" fill="none" stroke="#64a9ff" stroke-width="4" stroke-linecap="round" />
+    <text x="297" y="464" font-size="24" fill="#f4f8ff">배율 100%</text>
+
+    <rect x="740" y="320" width="325" height="166" rx="16" fill="#173334" stroke="#57cabb" stroke-width="3" />
+    <rect x="835" y="344" width="135" height="89" rx="9" fill="#22625d" stroke="#7de3d4" stroke-width="2" />
+    <path d="M835 368h135m-112 24h67m-67 18h39" fill="none" stroke="#dafff7" stroke-width="4" stroke-linecap="round" />
+    <path d="M902 486v44m-44 0h89" fill="none" stroke="#57cabb" stroke-width="4" stroke-linecap="round" />
+    <text x="902" y="464" font-size="24" fill="#f4f8ff">배율 150%</text>
+
+    <text x="600" y="368" font-size="27" font-weight="700" fill="#f4f8ff">창을 옮긴다</text>
+    <path d="M485 397h230m-12-10 12 10-12 10m-206-20-12 10 12 10" fill="none" stroke="#9dc7f1" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="600" y="442" font-size="23" fill="#c6defb">표시와 입력을 비교한다</text>
+  </g>
+</svg>
