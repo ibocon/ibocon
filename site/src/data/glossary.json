@@ -161,6 +161,20 @@
       "forbidden": ["퍼머링크", "퍼머 링크", "고정 링크"]
     },
     {
+      "id": "dpi-awareness",
+      "term": "DPI 인식",
+      "category": "tooling",
+      "definition": "Windows 앱이나 창이 디스플레이 배율을 처리하는 방식을 나타낸다.",
+      "forbidden": ["DPI 어웨어니스"]
+    },
+    {
+      "id": "application-manifest",
+      "term": "앱 매니페스트",
+      "category": "tooling",
+      "definition": "Windows 실행 파일의 호환성 및 기본 DPI 인식 수준처럼 운영체제가 적용할 설정을 선언하는 XML이다.",
+      "forbidden": ["앱 메니페스트"]
+    },
+    {
       "id": "on-premises",
       "term": "온프레미스",
       "category": "tooling",

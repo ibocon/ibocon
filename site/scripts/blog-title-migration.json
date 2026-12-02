@@ -97,6 +97,7 @@
   { "file": "xamarin-bindableproperty-override.md", "title": "Xamarin BindableProperty 동작을 바꾸는 방법: Override" },
   { "file": "xamarin-custom-renderer-platform-specific.md", "title": "Xamarin 플랫폼별 화면을 구현하는 방법: Custom Renderer" },
   { "file": "xamarin-device-independent-units.md", "title": "Xamarin 화면 크기를 맞추는 방법: Device Independent Units" },
+  { "file": "windows-per-monitor-dpi.md", "title": "Windows 앱의 흐릿한 화면을 DPI 매니페스트로 진단한다" },
   { "file": "xamarin-effects-platform-specific.md", "title": "Xamarin Effects로 플랫폼 기능을 적용하는 방법: 효과" },
   { "file": "xamarin-ios-safearea-custom-effect.md", "title": "Xamarin iOS SafeArea를 반영하는 방법: CustomEffect" },
   { "file": "xamarin-mvvmcross-data-binding.md", "title": "MvvmCross 데이터 바인딩을 구성하는 방법: Xamarin" },
