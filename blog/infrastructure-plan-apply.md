@@ -7,7 +7,7 @@ authoringVersion: 1
 audience: "topic-new-developer"
 articleType: "design"
 coverImage: "/post-covers/infrastructure-plan-apply.svg"
-draft: true
+draft: false
 ---
 
 ## 핵심 요약
