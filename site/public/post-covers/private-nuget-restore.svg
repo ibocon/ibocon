@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-labelledby="title description">
+  <title id="title">사내 NuGet CI 실패를 확인하는 순서</title>
+  <desc id="description">패키지 산출물, 공급원 매핑, 복원 로그를 차례로 확인한다.</desc>
+  <rect x="132" y="88" width="936" height="454" rx="28" fill="#111b2d" />
+  <text x="180" y="177" fill="#f1f5f9" font-family="sans-serif" font-size="42" font-weight="700">사내 NuGet CI 점검</text>
+  <g fill="#1e3048" stroke="#3b526e" stroke-width="2">
+    <rect x="180" y="234" width="248" height="234" rx="18" />
+    <rect x="476" y="234" width="248" height="234" rx="18" />
+    <rect x="772" y="234" width="248" height="234" rx="18" />
+  </g>
+  <g fill="none" stroke="#92e2d5" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M262 300l42-20 42 20v47l-42 21-42-21z M262 300l42 20 42-20 M304 320v48" />
+    <path d="M569 285h62v28h-62z M548 338h37v25h-37z M615 338h37v25h-37z M600 313v12 M567 338v-13h66v13" />
+    <path d="M864 280h49l15 15v72h-64z M880 314h31 M880 331h31 M880 348h19" />
+    <path d="M440 347h24l-8-8 M464 347l-8 8 M736 347h24l-8-8 M760 347l-8 8" />
+  </g>
+  <g fill="#f1f5f9" font-family="sans-serif" font-size="28" font-weight="700" text-anchor="middle">
+    <text x="304" y="423">패키지 생성</text>
+    <text x="600" y="423">공급원 매핑</text>
+    <text x="896" y="423">복원 로그</text>
+  </g>
+</svg>
