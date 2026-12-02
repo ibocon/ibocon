@@ -7,6 +7,20 @@
   ],
   "terms": [
     {
+      "id": "image-tag",
+      "term": "이미지 태그",
+      "category": "tooling",
+      "definition": "레지스트리의 이미지에 붙이는 이름이다. 레지스트리 정책에 따라 같은 이름을 다른 이미지에 연결할 수 있다.",
+      "forbidden": []
+    },
+    {
+      "id": "image-digest",
+      "term": "이미지 다이제스트",
+      "category": "tooling",
+      "definition": "이미지 매니페스트나 이미지 인덱스의 내용을 해시한 식별자다. 태그가 바뀌어도 같은 다이제스트는 같은 대상을 가리킨다.",
+      "forbidden": []
+    },
+    {
       "id": "domain-layer",
       "term": "Domain 레이어",
       "category": "layer",
@@ -96,6 +110,20 @@
       "category": "domain",
       "definition": "생성자를 대신해 객체를 만드는 정적 메서드다. 객체를 만들기 전에 규칙을 검증할 수 있다.",
       "forbidden": ["팩터리 메서드", "팩토리메서드", "팩토리 함수"]
+    },
+    {
+      "id": "external-secret",
+      "term": "ExternalSecret",
+      "category": "tooling",
+      "definition": "외부 저장소에서 가져올 데이터와 그 데이터로 채울 Kubernetes Secret을 지정하는 사용자 정의 리소스다.",
+      "forbidden": ["External Secret", "External Secrets 리소스"]
+    },
+    {
+      "id": "kubernetes-secret",
+      "term": "Secret",
+      "category": "tooling",
+      "definition": "비밀번호나 토큰처럼 민감한 데이터를 워크로드 설정과 분리해 보관하는 Kubernetes 객체다.",
+      "forbidden": ["시크릿", "쿠버네티스 시크릿"]
     },
     {
       "id": "orm",
