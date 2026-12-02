@@ -13,7 +13,7 @@ public sealed class BlogSearchTests
 {
     private static readonly string[] AllowedBlogTags =
     [
-        "architecture", "backend", "clean-architecture", "csharp", "ddd", "dotnet",
+        "architecture", "backend", "csharp", "ddd", "dotnet",
         "frontend", "kubernetes", "maui", "observability", "postfix", "security",
     ];
 

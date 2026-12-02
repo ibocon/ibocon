@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-labelledby="title description">
+  <title id="title">staging 태그에서 production 다이제스트까지</title>
+  <desc id="description">staging 태그로 후보를 선택하고 검증한 이미지의 다이제스트를 production 참조에 기록하는 흐름이다.</desc>
+  <rect width="1200" height="630" fill="#0f172a" />
+  <text x="132" y="155" fill="#f1f5f9" font-family="Malgun Gothic, sans-serif" font-size="48" font-weight="700">검증한 이미지를 운영에 고정한다</text>
+  <g font-family="Malgun Gothic, sans-serif">
+    <rect x="132" y="230" width="270" height="240" rx="24" fill="#172554" stroke="#60a5fa" stroke-width="2" />
+    <rect x="465" y="230" width="270" height="240" rx="24" fill="#29243d" stroke="#c4b5fd" stroke-width="2" />
+    <rect x="798" y="230" width="270" height="240" rx="24" fill="#123333" stroke="#5eead4" stroke-width="2" />
+    <text x="158" y="284" fill="#bfdbfe" font-size="27">staging</text>
+    <text x="491" y="284" fill="#ddd6fe" font-size="27">검증</text>
+    <text x="824" y="284" fill="#99f6e4" font-size="27">production</text>
+    <text x="158" y="348" fill="#f8fafc" font-size="32" font-weight="700">태그로 선택</text>
+    <text x="491" y="348" fill="#f8fafc" font-size="32" font-weight="700">다이제스트 기록</text>
+    <text x="824" y="348" fill="#f8fafc" font-size="32" font-weight="700">이미지 참조 갱신</text>
+    <text x="158" y="414" fill="#bfdbfe" font-family="monospace" font-size="23">:staging-42</text>
+    <text x="491" y="414" fill="#ddd6fe" font-family="monospace" font-size="23">sha256:0123…</text>
+    <text x="824" y="414" fill="#99f6e4" font-family="monospace" font-size="23">@sha256:0123…</text>
+  </g>
+  <path d="M 415 350 H 451 M 440 339 L 451 350 L 440 361 M 748 350 H 784 M 773 339 L 784 350 L 773 361" fill="none" stroke="#cbd5e1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

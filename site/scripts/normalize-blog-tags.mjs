@@ -2,7 +2,7 @@ import { readFile, readdir, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-const allowedTags = new Set(['architecture', 'backend', 'clean-architecture', 'csharp', 'ddd', 'dotnet', 'frontend', 'kubernetes', 'maui', 'observability', 'postfix', 'security']);
+const allowedTags = new Set(['architecture', 'backend', 'csharp', 'ddd', 'dotnet', 'frontend', 'kubernetes', 'maui', 'observability', 'postfix', 'security']);
 const write = process.argv.includes('--write');
 
 async function markdownFiles(directory) {
@@ -18,7 +18,9 @@ export function normalizeFrontMatter(source) {
   const tagMatch = source.match(/^tags:\s*\[([^\]]*)\]\r?$/m);
   if (!category || !tagMatch) throw new Error('blog-frontmatter-category-or-tags-missing');
   const tags = [...new Set([category, ...tagMatch[1].match(/[a-z0-9-]+/g) ?? []]
-    .map((tag) => tag.toLowerCase()).filter((tag) => tag !== 'tistory'))];
+    .map((tag) => tag.toLowerCase())
+    .map((tag) => tag === 'clean-architecture' ? 'architecture' : tag)
+    .filter((tag) => tag !== 'tistory'))];
   if (tags.length === 0 || tags.length > 5 || tags.some((tag) => !allowedTags.has(tag))) {
     throw new Error(`blog-tag-contract-invalid: ${tags.join(',')}`);
   }

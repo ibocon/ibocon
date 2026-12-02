@@ -1,7 +1,6 @@
 export const BLOG_TAGS = [
   'architecture',
   'backend',
-  'clean-architecture',
   'csharp',
   'ddd',
   'dotnet',
