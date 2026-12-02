@@ -119,6 +119,13 @@
       "forbidden": ["퍼머링크", "퍼머 링크", "고정 링크"]
     },
     {
+      "id": "package-source-mapping",
+      "term": "패키지 공급원 매핑",
+      "category": "tooling",
+      "definition": "패키지 ID 패턴에 따라 NuGet이 검색할 패키지 공급원을 제한하는 설정이다.",
+      "forbidden": ["패키지 소스 매핑"]
+    },
+    {
       "id": "on-premises",
       "term": "온프레미스",
       "category": "tooling",
