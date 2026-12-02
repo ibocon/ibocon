@@ -46,6 +46,7 @@
   { "file": "dotnet-unification-and-maui.md", "title": ".NET 통합 플랫폼을 이해하는 방법: MAUI" },
   { "file": "ecmascript-reading-guide-part-1.md", "title": "ECMAScript를 읽는 방법 1: 언어의 핵심 개념" },
   { "file": "ecmascript-reading-guide-part-2.md", "title": "ECMAScript를 읽는 방법 2: 명세와 동작 원리" },
+  { "file": "flux-image-automation-write.md", "title": "Flux 이미지 자동화가 멈춘 지점을 Git 푸시까지 추적한다" },
   { "file": "gitops-image-pinning.md", "title": "staging에서는 태그를 갱신하고 production에서는 이미지를 고정한다" },
   { "file": "http2-in-depth.md", "title": "HTTP 2의 성능을 이해하는 방법: 전송 구조와 변화" },
   { "file": "kubernetes-alertmanager-postfix-open-relay.md", "title": "Postfix 오픈 릴레이를 막는 4가지 경계" },
