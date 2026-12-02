@@ -7,6 +7,20 @@
   ],
   "terms": [
     {
+      "id": "image-tag",
+      "term": "이미지 태그",
+      "category": "tooling",
+      "definition": "레지스트리의 이미지에 붙이는 이름이다. 레지스트리 정책에 따라 같은 이름을 다른 이미지에 연결할 수 있다.",
+      "forbidden": []
+    },
+    {
+      "id": "image-digest",
+      "term": "이미지 다이제스트",
+      "category": "tooling",
+      "definition": "이미지 매니페스트나 이미지 인덱스의 내용을 해시한 식별자다. 태그가 바뀌어도 같은 다이제스트는 같은 대상을 가리킨다.",
+      "forbidden": []
+    },
+    {
       "id": "domain-layer",
       "term": "Domain 레이어",
       "category": "layer",
@@ -98,6 +112,20 @@
       "forbidden": ["팩터리 메서드", "팩토리메서드", "팩토리 함수"]
     },
     {
+      "id": "external-secret",
+      "term": "ExternalSecret",
+      "category": "tooling",
+      "definition": "외부 저장소에서 가져올 데이터와 그 데이터로 채울 Kubernetes Secret을 지정하는 사용자 정의 리소스다.",
+      "forbidden": ["External Secret", "External Secrets 리소스"]
+    },
+    {
+      "id": "kubernetes-secret",
+      "term": "Secret",
+      "category": "tooling",
+      "definition": "비밀번호나 토큰처럼 민감한 데이터를 워크로드 설정과 분리해 보관하는 Kubernetes 객체다.",
+      "forbidden": ["시크릿", "쿠버네티스 시크릿"]
+    },
+    {
       "id": "orm",
       "term": "ORM",
       "category": "tooling",
@@ -138,6 +166,27 @@
       "category": "tooling",
       "definition": "패키지 업로드와 제출 상태 조회 등 Microsoft Store의 Partner Center 작업을 명령줄에서 수행하는 도구다.",
       "forbidden": ["MS Store Developer CLI", "MS 스토어 개발자 CLI"]
+    },
+    {
+      "id": "loopback-redirect",
+      "term": "루프백 리디렉션",
+      "category": "tooling",
+      "definition": "브라우저를 같은 기기의 루프백 주소로 이동시켜 앱이 응답을 받게 하는 방식이다.",
+      "forbidden": ["루프백 리다이렉트", "루프백 리다이렉션"]
+    },
+    {
+      "id": "authorization-code",
+      "term": "인가 코드",
+      "category": "tooling",
+      "definition": "인가 서버가 발급하고 클라이언트가 토큰으로 교환하는 일회용 값이다.",
+      "forbidden": ["권한 부여 코드", "인증 코드"]
+    },
+    {
+      "id": "pkce",
+      "term": "PKCE",
+      "category": "tooling",
+      "definition": "인가 요청 때 보낸 챌린지와 코드 교환 때 제출한 검증값을 대조해 인가 코드 교환을 보호하는 방식이다.",
+      "forbidden": ["픽시"]
     }
   ]
 }

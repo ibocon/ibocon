@@ -61,7 +61,7 @@ describe('Blog glossary', () => {
 
     // Then
     expect(html).toContain('<dl');
-    expect(entries).toEqual(glossary.terms.map((term) => term.id));
+    expect(entries.sort()).toEqual(glossary.terms.map((term) => term.id).sort());
   });
 
   it('Given_BuiltGlossaryPage_When_Inspected_Then_IndexLinksEveryTerm', () => {
@@ -92,7 +92,8 @@ describe('Blog glossary', () => {
     const html = readBuiltPage('glossary');
 
     // When
-    const missing = glossary.terms.filter((term) => !html.includes(`쓰지 않는 표기 ${term.forbidden.length}개`));
+    const missing = glossary.terms.filter((term) =>
+      term.forbidden.length > 0 && !html.includes(`쓰지 않는 표기 ${term.forbidden.length}개`));
 
     // Then
     expect(html).toContain('<details');

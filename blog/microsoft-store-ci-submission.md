@@ -28,7 +28,7 @@ Windows 러너에서 .NET MAUI의 Windows 워크로드를 설치하고 `dotnet p
 
 ### 제출을 선택한 실행에서 CLI를 설치하고 인증한다
 
-`publish_to_store`을 켜면 `microsoft/setup-msstore-cli@v1`이 러너에 CLI를 설치한다. 다음 단계에서 GitHub Actions의 시크릿을 읽어 `msstore reconfigure`로 인증 설정을 구성한다. 앱과 제출 상태를 직접 조회하는 API 호출에는 별도로 발급받은 액세스 토큰을 사용한다. [해당 시점의 워크플로](https://github.com/ibocon/Orchid.Desktop/blob/0de0603/.github/workflows/publish-desktop-windows-store.yml)
+`publish_to_store`을 켜면 `microsoft/setup-msstore-cli@v1`이 러너에 CLI를 설치한다. 다음 단계에서 GitHub Actions에 저장한 인증 정보를 읽어 `msstore reconfigure`로 인증 설정을 구성한다. 앱과 제출 상태를 직접 조회하는 API 호출에는 별도로 발급받은 액세스 토큰을 사용한다. [해당 시점의 워크플로](https://github.com/ibocon/Orchid.Desktop/blob/0de0603/.github/workflows/publish-desktop-windows-store.yml)
 
 ### 필요한 경우 빈 본문으로 제출 초안을 요청한다
 
