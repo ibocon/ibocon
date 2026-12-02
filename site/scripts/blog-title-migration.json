@@ -1,4 +1,5 @@
 [
+  { "file": "gitops-secret-readiness.md", "title": "Secret 준비 상태로 운영 롤아웃의 진행 여부를 판단한다" },
   { "file": "blazor-apply-sass.md", "title": "Sass를 Blazor에 적용하는 방법: 스타일 빌드" },
   { "file": "blazor-webassembly-webpack-typescript-sass-setup.md", "title": "Blazor 개발 환경을 구성하는 방법: Webpack과 TypeScript" },
   { "file": "browser-rendering-change.md", "title": "브라우저 렌더링 5: 변경을 화면에 반영하는 과정" },

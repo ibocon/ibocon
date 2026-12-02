@@ -98,6 +98,20 @@
       "forbidden": ["팩터리 메서드", "팩토리메서드", "팩토리 함수"]
     },
     {
+      "id": "external-secret",
+      "term": "ExternalSecret",
+      "category": "tooling",
+      "definition": "외부 저장소에서 가져올 데이터와 그 데이터로 채울 Kubernetes Secret을 지정하는 사용자 정의 리소스다.",
+      "forbidden": ["External Secret", "External Secrets 리소스"]
+    },
+    {
+      "id": "kubernetes-secret",
+      "term": "Secret",
+      "category": "tooling",
+      "definition": "비밀번호나 토큰처럼 민감한 데이터를 워크로드 설정과 분리해 보관하는 Kubernetes 객체다.",
+      "forbidden": ["시크릿", "쿠버네티스 시크릿"]
+    },
+    {
       "id": "orm",
       "term": "ORM",
       "category": "tooling",
