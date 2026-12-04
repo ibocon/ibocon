@@ -116,11 +116,11 @@
 
 ## 📝 최근 엔지니어링 노트 (Recent Notes)
 <!-- BLOG-POST-LIST:START -->
+- [CI 로그에서 사내 NuGet 패키징 실패와 복원 실패를 구분한다](https://blog.botanicsoft.com/private-nuget-restore/)
 - [Flux 이미지 자동화가 멈춘 지점을 Git 푸시까지 추적한다](https://blog.botanicsoft.com/flux-image-automation-write/)
 - [인프라 정리에서 검토한 변경만 적용하는 흐름을 설계한다](https://blog.botanicsoft.com/infrastructure-plan-apply/)
+- [CI에서 MSIX를 만들고 Microsoft Store 제출에 연결한다](https://blog.botanicsoft.com/microsoft-store-ci-submission/)
 - [RabbitMQ 가상 호스트를 유지하며 관리 주체를 옮긴다](https://blog.botanicsoft.com/rabbitmq-vhost-ownership/)
-- [Peony를 모노레포에서 서비스별 저장소로 나눈 이유](https://blog.botanicsoft.com/peony-monorepo-split-fifteen-services/)
-- [Postfix 오픈 릴레이를 막는 4가지 경계](https://blog.botanicsoft.com/kubernetes-alertmanager-postfix-open-relay/)
 <!-- BLOG-POST-LIST:END -->
 
 ---
