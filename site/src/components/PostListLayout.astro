@@ -6,6 +6,7 @@ import Footer from './Footer.astro';
 import Header from './Header.astro';
 import PostCard from './PostCard.astro';
 import Pagination from './Pagination.astro';
+import ProfileHero from './ProfileHero.astro';
 import { absoluteLocaleUrl } from '../lib/locale';
 import { siteCopy } from '../lib/site-copy';
 import { getPublishedPosts } from '../lib/blog-posts';
@@ -50,10 +51,12 @@ const toAbsolute = (href: string) => new URL(href, 'https://blog.botanicsoft.com
   <body>
     <Header locale={locale} page="home" />
     <main class="container">
-      <header class="hero">
-        <h1>{heading}</h1>
-        <p>{copy.technicalScope}</p>
-      </header>
+      {isHome && slice.page === 1 ? <ProfileHero locale={locale} /> : (
+        <header class="hero">
+          <h1>{heading}</h1>
+          <p>{copy.technicalScope}</p>
+        </header>
+      )}
       <section>
         <section class="post-discovery" aria-labelledby="post-search-label">
           <form class="search-form" role="search">

@@ -1,6 +1,7 @@
 ---
 import { alternatePath, localeNames, locales, type Locale, type LocalizedPage } from '../lib/locale';
 import { siteCopy } from '../lib/site-copy';
+import ProfileAvatar from './ProfileAvatar.astro';
 
 interface Props { locale?: Locale; page?: LocalizedPage; }
 const { locale = 'ko', page = 'home' } = Astro.props;
@@ -20,7 +21,10 @@ const deploymentId = [
 
 <header class="site-header" data-deployment-id={deploymentId} data-theme-dark-label={copy.themeDarkLabel} data-theme-light-label={copy.themeLightLabel}>
   <div class="header-inner">
-    <a href={alternatePath(locale, 'home')} class="brand-title">{copy.brandName}</a>
+    <a href={alternatePath(locale, 'home')} class="brand-title">
+      <ProfileAvatar size={36} />
+      <span>{copy.brandName}</span>
+    </a>
     <nav class="header-nav" aria-label={copy.primaryNavigationLabel}>
       <div class="header-nav-primary">
         <a href={alternatePath(locale, 'home')}>{copy.homeLabel}</a>

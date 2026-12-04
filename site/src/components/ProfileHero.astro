@@ -1,0 +1,39 @@
+---
+import ProfileAvatar from './ProfileAvatar.astro';
+import { alternatePath, type Locale } from '../lib/locale';
+import { siteCopy } from '../lib/site-copy';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const copy = siteCopy[locale];
+---
+
+<header class="hero profile-hero">
+  <ProfileAvatar size={112} />
+  <div>
+    <h1>{copy.brandName}</h1>
+    <p>{copy.technicalScope}</p>
+    <a href={alternatePath(locale, 'about')}>{copy.aboutLabel}</a>
+  </div>
+</header>
+
+<style>
+  .profile-hero {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-5);
+  }
+
+  .profile-hero > div {
+    flex: 1 1 16rem;
+    min-width: 0;
+  }
+
+  .profile-hero p {
+    margin: 0 0 var(--space-3);
+  }
+</style>

@@ -1,0 +1,21 @@
+---
+interface Props {
+  size: number;
+}
+
+const { size } = Astro.props;
+---
+
+<img src="/profile-yegun-kim.png" alt="" width={size} height={size} decoding="async" />
+
+<style>
+  img {
+    display: block;
+    flex: none;
+    aspect-ratio: 1;
+    border: 1px solid var(--border-color);
+    border-radius: 50%;
+    background: var(--bg-secondary);
+    object-fit: cover;
+  }
+</style>
