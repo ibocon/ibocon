@@ -3,6 +3,7 @@ import Analytics from '../../components/Analytics.astro';
 import Favicon from '../../components/Favicon.astro';
 import Footer from '../../components/Footer.astro';
 import Header from '../../components/Header.astro';
+import ProfileHero from '../../components/ProfileHero.astro';
 import { absoluteLocaleUrl } from '../../lib/locale';
 import { siteCopy } from '../../lib/site-copy';
 import '../../styles/global.css';
@@ -28,10 +29,9 @@ const copy = siteCopy[locale];
   <body>
     <Header locale={locale} page="home" />
     <main class="container prose static-page">
-      <h1>{copy.brandName}</h1>
-      <p>{copy.aboutSummary}</p>
+      <ProfileHero locale={locale} />
       <p>This English section provides the publisher and editorial trust information. Existing technical posts remain available in their original Korean unless a reviewed translation is published.</p>
-      <p><a href="/en/about/">About the publisher</a> · <a href="/en/editorial-policy/">Editorial policy</a> · <a href="https://github.com/ibocon" target="_blank" rel="noopener noreferrer">GitHub</a></p>
+      <p><a href="/en/editorial-policy/">Editorial policy</a> · <a href="https://github.com/ibocon" target="_blank" rel="noopener noreferrer">GitHub</a></p>
     </main>
     <Footer locale={locale} />
   </body>

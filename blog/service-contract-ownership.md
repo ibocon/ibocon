@@ -2,7 +2,7 @@
 title: "공유 계약을 서비스별 클라이언트로 옮긴다"
 description: "Product와 User의 요청·응답 타입을 공유 패키지에서 서비스별 클라이언트로 옮긴 과정을 설명한다. 이동 전후의 프로젝트 참조를 비교하고, 기존 소비자가 새 계약을 받는 경로와 패키지 순환을 확인하는 방법을 살펴본다."
 pubDate: 2026-12-02
-tags: ["architecture", "dotnet", "nuget"]
+tags: ["architecture", "dotnet"]
 authoringVersion: 1
 audience: "topic-new-developer"
 articleType: "design"
