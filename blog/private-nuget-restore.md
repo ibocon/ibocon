@@ -2,7 +2,7 @@
 title: "CI 로그에서 사내 NuGet 패키징 실패와 복원 실패를 구분한다"
 description: "사내 NuGet 패키지를 쓰는 CI에서 실패가 발생하면 이번 실행의 패키지 산출물, 공급원 매핑, 복원 로그를 차례로 대조한다. 패키징과 복원 중 어느 단계부터 점검할지 판단하는 기준을 정리한다."
 pubDate: 2026-12-03
-tags: ["dotnet", "nuget", "ci"]
+tags: ["dotnet"]
 authoringVersion: 1
 audience: "topic-new-developer"
 articleType: "concept"
