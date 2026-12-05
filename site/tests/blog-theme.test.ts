@@ -65,6 +65,7 @@ describe('Blog theme and content rendering', () => {
   it('Given_ListLayoutMarkup_When_Inspected_Then_RendersTagLinksWithCurrentState', () => {
     // Given
     const index = readFileSync(resolve(process.cwd(), 'src/components/PostListLayout.astro'), 'utf8');
+    const post = readFileSync(resolve(process.cwd(), 'src/pages/[...slug].astro'), 'utf8');
 
     // When
     const hasTagFilter = index.includes('id="tag-filter"') && index.includes('aria-label="Post tags"');
@@ -75,6 +76,9 @@ describe('Blog theme and content rendering', () => {
     expect(index).toContain('전체 태그');
     expect(index).toContain('href={`/tags/${tag}/`}');
     expect(index).toContain("aria-current={tag === activeTag ? 'page' : undefined}");
+    expect(index).not.toContain('AdSenseSlot');
+    expect(index).not.toContain('blog-home-bottom');
+    expect(post).toContain('<AdSenseSlot slotId="blog-post-bottom" />');
   });
 
   it('Given_GlobalStyles_When_Inspected_Then_HiddenAttributeOverridesComponentDisplay', () => {

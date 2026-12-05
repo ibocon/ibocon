@@ -71,7 +71,7 @@ graph TB
 | `paginate`, `pagePath` | 페이지 슬라이스, 이전·다음 링크, 경로 규칙(`/`, `/page/N/`, `/tags/태그/page/N/`). 순수 함수 |
 | `HOME_PAGE_SIZE` | 페이지당 글 수 12. 값 변경 지점은 이 상수 하나 |
 | `toSearchEntry` | 제목·설명·태그·링크·날짜만 담은 검색 항목. 본문은 포함하지 않음 |
-| `PostListLayout` | head, 제목, 검색 UI, 태그 링크 목록, 카드 목록, 페이지네이션, 광고 슬롯, 검색 스크립트의 공통 골격과 `rel=prev/next`·canonical |
+| `PostListLayout` | head, 제목, 검색 UI, 태그 링크 목록, 카드 목록, 페이지네이션, 검색 스크립트의 공통 골격과 `rel=prev/next`·canonical. 광고 슬롯은 렌더링하지 않는다 |
 | `PostCard` | 커버, 태그, 날짜, 읽기 시간, 제목, 설명을 가진 목록 카드. 커버 표시 면 정책의 대상 |
 | `Pagination` | 페이지 번호 링크와 `aria-current`. 한 페이지뿐이면 렌더링하지 않음 |
 | `search-index.json.ts` | 빌드 시 검색 항목 전체를 JSON 한 파일로 출력 |

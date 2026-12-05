@@ -1,7 +1,6 @@
 ---
 import Analytics from './Analytics.astro';
 import Favicon from './Favicon.astro';
-import AdSenseSlot from './AdSenseSlot.astro';
 import Footer from './Footer.astro';
 import Header from './Header.astro';
 import PostCard from './PostCard.astro';
@@ -82,7 +81,6 @@ const toAbsolute = (href: string) => new URL(href, 'https://blog.botanicsoft.com
         </div>
         <Pagination page={slice.page} totalPages={slice.totalPages} basePath={basePath} prevHref={slice.prevHref} nextHref={slice.nextHref} />
       </section>
-      <AdSenseSlot slotId="blog-home-bottom" />
     </main>
     <Footer locale={locale} />
     <script>
