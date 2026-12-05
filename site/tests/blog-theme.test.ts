@@ -78,7 +78,30 @@ describe('Blog theme and content rendering', () => {
     expect(index).toContain("aria-current={tag === activeTag ? 'page' : undefined}");
     expect(index).not.toContain('AdSenseSlot');
     expect(index).not.toContain('blog-home-bottom');
-    expect(post).toContain('<AdSenseSlot slotId="blog-post-bottom" />');
+    expect(post).toContain('<AdSenseSlot slotId={postBottomAdSlotId} />');
+    expect(post).toContain("import.meta.env.PUBLIC_ADSENSE_POST_BOTTOM_SLOT_ID || 'blog-post-bottom'");
+  });
+
+  it('Given_AdSenseSlot_When_AdIsUnfilledOrBlocked_Then_SlotCollapsesWithoutHidingFilledAds', () => {
+    // Given
+    const styles = readFileSync(resolve(process.cwd(), 'src/styles/global.css'), 'utf8');
+    const slot = readFileSync(resolve(process.cwd(), 'src/components/AdSenseSlot.astro'), 'utf8');
+
+    // When
+    const collapsesUnfilled = styles.includes('.adsense-container .adsbygoogle[data-ad-status="unfilled"] { display: none !important; }');
+    const collapsesContainer = styles.includes('.adsense-container:has(> .adsbygoogle[data-ad-status="unfilled"]) { display: none; }');
+
+    // Then
+    expect(collapsesUnfilled).toBe(true);
+    expect(collapsesContainer).toBe(true);
+    expect(slot).toContain('new MutationObserver(sync)');
+    expect(slot).toContain("attributeFilter: ['data-ad-status']");
+    expect(slot).toContain("status === 'unfilled'");
+    expect(slot).toContain('container.hidden = true');
+    expect(slot).toContain("status === 'filled'");
+    expect(slot).toContain('container.hidden = false');
+    expect(slot).toContain("this.closest('.adsense-container')?.setAttribute('hidden', '')");
+    expect(slot).toContain('data-ad-slot={slotId}');
   });
 
   it('Given_GlobalStyles_When_Inspected_Then_HiddenAttributeOverridesComponentDisplay', () => {

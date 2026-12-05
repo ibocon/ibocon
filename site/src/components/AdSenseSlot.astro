@@ -16,6 +16,7 @@ const clientId = import.meta.env.PUBLIC_ADSENSE_CLIENT_ID;
       async
       src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${clientId}`}
       crossorigin="anonymous"
+      onerror="this.closest('.adsense-container')?.setAttribute('hidden', '')"
     ></script>
     <ins
       class="adsbygoogle"
@@ -27,6 +28,20 @@ const clientId = import.meta.env.PUBLIC_ADSENSE_CLIENT_ID;
     ></ins>
     <script is:inline>
       (window.adsbygoogle = window.adsbygoogle || []).push({});
+    </script>
+    <script is:inline>
+      (() => {
+        const container = document.currentScript?.closest('.adsense-container');
+        const ins = container?.querySelector('ins.adsbygoogle');
+        if (!container || !ins) return;
+        const sync = () => {
+          const status = ins.dataset.adStatus;
+          if (status === 'unfilled') container.hidden = true;
+          else if (status === 'filled') container.hidden = false;
+        };
+        new MutationObserver(sync).observe(ins, { attributes: true, attributeFilter: ['data-ad-status'] });
+        sync();
+      })();
     </script>
   </aside>
 )}

@@ -199,6 +199,9 @@ a.filter-chip { text-decoration: none; }
 .post-header .badge { margin-bottom: 0; }
 .adsense-container { max-width: 100%; min-width: 0; overflow-x: clip; }
 .adsense-container .adsbygoogle { display: block; max-width: 100%; min-width: 0; }
+/* 미충전 광고는 Google이 화면 안 단위의 높이를 유지하므로 슬롯과 컨테이너를 함께 접는다. */
+.adsense-container .adsbygoogle[data-ad-status="unfilled"] { display: none !important; }
+.adsense-container:has(> .adsbygoogle[data-ad-status="unfilled"]) { display: none; }
 .prose pre { padding: 16px; border-radius: 8px; overflow-x: auto; white-space: pre !important; overflow-wrap: normal; word-break: normal; background: var(--code-bg); }
 .prose :not(pre) > code { background: var(--accent-subtle); border-radius: 4px; padding: 2px 5px; }
 .prose pre, .prose code, .prose .astro-code { font-family: var(--font-code); font-variant-ligatures: contextual; font-size: .9em; }
