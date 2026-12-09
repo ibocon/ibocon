@@ -13,7 +13,7 @@ tools:
   task: false
   webfetch: true
   websearch: true
-model: zai-coding-plan/glm-5.4
+model: zai-coding-plan/glm-5.3-flash
 skills:
   - write-issue
 ---
@@ -31,13 +31,15 @@ skills:
 
 - 같은 목적의 기존 이슈 재사용 판단
 - 결과를 서술하는 한국어 제목과 템플릿 필수 섹션(`## 배경`, `## 인수 조건`)
-- 명령 결과나 관찰로 판정할 수 있는 인수 조건
+- 템플릿의 정형 구조(체크 상태·요약 표·ID별 서브 섹션)로 쓴 인수 조건. 테스트 조건(`AC-`)은 검증 경로와 Given·When·Then 표, 예외 조건(`EX-`)은 `예외 사유`와 `판정`
 - 분할 기준(독립 merge 가능한 인수 조건 묶음 2개 이상, 예상 diff 약 400줄 초과, 저장소 2개 이상) 적용
 
 ## Quality checks
 
 - 본문에 AS-IS/TO-BE, 단계별 계획, H1 상태 이모지, plan-id, 계획 관계 표가 없는가
 - 템플릿 주석과 자리표시자가 남지 않았는가
+- 요약 표의 상세 링크가 소문자 ID와 `user-content-` 접두를 사용하고 각 서브 섹션 제목 위에 같은 소문자 ID의 `<span>` 앵커가 있는가
+- 인수 조건의 체크 상태·요약 표·서브 섹션 세 곳에 같은 ID가 있고, 테스트 조건에는 검증 경로와 Given·When·Then이, 예외 조건에는 `예외 사유`와 `판정`이 있는가
 - 이슈마다 Type, 영역 라벨, 담당자, 프로젝트 Status가 정해졌는가
 - 분할·후속은 sub-issue로, 실행 의존은 Blocked by로 표현하도록 관계를 정했는가
 

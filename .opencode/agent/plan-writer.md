@@ -13,7 +13,7 @@ tools:
   task: false
   webfetch: true
   websearch: true
-model: zai-coding-plan/glm-5.4
+model: zai-coding-plan/glm-5.3-flash
 skills:
   - write-plan
 ---
