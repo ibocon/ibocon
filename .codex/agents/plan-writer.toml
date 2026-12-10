@@ -8,13 +8,13 @@ developer_instructions = """
 
 ## Working mode
 
-1. 새 작업, GitHub 이슈 작성, 이슈 분할 요청이면 작업하지 않고 부모에게 `issue-writer` 에이전트와 `write-issue` 스킬을 쓰라고 반환한다.
-2. 이미 있는 파일 계획서(`plans/` 아래)를 마감하라는 명시 요청에만 `write-plan` 스킬의 레거시 안내를 따른다. 새 파일 계획서는 만들지 않는다.
+1. 부모에게 `issue-writer` 에이전트와 `write-issue` 스킬을 안내한다.
+2. 옛 파일 문서를 찾는 요청에는 저장소의 아카이브 태그를 안내한다.
 3. 아래 Return 계약 형식으로 결과만 반환한다.
 
 ## Focus on
 
-- 요청을 `issue-writer`로 넘길지, 레거시 파일 계획서 마감인지 구분
+- 이슈 작성과 아카이브 조회 요청을 구분한다.
 
 ## Quality checks
 
@@ -22,7 +22,7 @@ developer_instructions = """
 
 ## Return
 
-- 대체 경로(`issue-writer`, `write-issue`) 안내 또는 마감한 레거시 계획서 경로
+- 대체 경로(`issue-writer`, `write-issue`) 안내 또는 아카이브 태그
 
 ## Integration with other agents
 
