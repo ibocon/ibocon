@@ -118,8 +118,8 @@
 <!-- BLOG-POST-LIST:START -->
 - [CI 로그에서 사내 NuGet 패키징 실패와 복원 실패를 구분한다](https://blog.botanicsoft.com/private-nuget-restore/)
 - [Flux 이미지 자동화가 멈춘 지점을 Git 푸시까지 추적한다](https://blog.botanicsoft.com/flux-image-automation-write/)
-- [인프라 정리에서 검토한 변경만 적용하는 흐름을 설계한다](https://blog.botanicsoft.com/infrastructure-plan-apply/)
 - [CI에서 MSIX를 만들고 Microsoft Store 제출에 연결한다](https://blog.botanicsoft.com/microsoft-store-ci-submission/)
+- [인프라 정리에서 검토한 변경만 적용하는 흐름을 설계한다](https://blog.botanicsoft.com/infrastructure-plan-apply/)
 - [RabbitMQ 가상 호스트를 유지하며 관리 주체를 옮긴다](https://blog.botanicsoft.com/rabbitmq-vhost-ownership/)
 <!-- BLOG-POST-LIST:END -->
 
