@@ -47,7 +47,7 @@
 
 1. 글을 쓰고 그림과 커버를 만든다.
 2. `pwsh -NoProfile -File site/scripts/Test-BlogPresentationConvention.ps1`을 실행해 진단을 해소한다.
-3. `pwsh -NoProfile -File scripts/Start-BlogSite.ps1`로 localhost를 열어 아래 체크리스트를 확인한다.
+3. `pwsh -NoProfile -File lib/Garden.Harness/src/hosts/ibocon/scripts/Start-BlogSite.ps1`로 localhost를 열어 아래 체크리스트를 확인한다.
 
 ## 화면 검토 체크리스트
 
