@@ -25,6 +25,8 @@ const { post } = Astro.props;
 const { Content, headings } = await render(post);
 const presentation = getPostPresentation(post.data, post.body ?? '');
 const tocHeadings = getTocHeadings(headings);
+// 실제 광고 단위 ID는 AdSense에서 발급받은 숫자다. 이름이 아닌 ID를 환경 변수로 주입한다.
+const postBottomAdSlotId = import.meta.env.PUBLIC_ADSENSE_POST_BOTTOM_SLOT_ID || 'blog-post-bottom';
 ---
 
 <!doctype html>
@@ -63,7 +65,7 @@ const tocHeadings = getTocHeadings(headings);
           <img class="post-cover" src={presentation.coverImage} alt={`${post.data.title} 대표 이미지`} decoding="async" />
         </header>
         <Content />
-        <AdSenseSlot slotId="blog-post-bottom" />
+        <AdSenseSlot slotId={postBottomAdSlotId} />
       </article>
       {tocHeadings.length > 0 && <nav class="toc" aria-label="Table of Contents"><strong>목차</strong><ul>{tocHeadings.map((heading) => <li class={`toc-depth-${heading.depth}`}><a href={`#${heading.slug}`}>{heading.text}</a></li>)}</ul></nav>}
     </main>
