@@ -7,14 +7,14 @@ import PostCard from './PostCard.astro';
 import Pagination from './Pagination.astro';
 import ProfileHero from './ProfileHero.astro';
 import { absoluteLocaleUrl } from '../lib/locale';
-import { siteCopy } from '../lib/site-copy';
+import { blogAuthorName, blogSiteCopy } from '../lib/site-copy';
 import { getPublishedPosts } from '../lib/blog-posts';
 import { pagePath } from '../lib/blog-pagination';
 import '../styles/global.css';
 
 const { slice, basePath, activeTag } = Astro.props;
 const locale = 'ko';
-const copy = siteCopy[locale];
+const copy = blogSiteCopy[locale];
 const allTags = [...new Set((await getPublishedPosts()).flatMap((post) => post.data.tags))].sort();
 const isHome = basePath === '/';
 const suffix = slice.page > 1 ? ` - ${slice.page}페이지` : '';
@@ -30,6 +30,7 @@ const toAbsolute = (href: string) => new URL(href, 'https://blog.botanicsoft.com
 <html lang="ko">
   <head>
     <meta charset="UTF-8" />
+    <meta name="author" content={blogAuthorName} />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>{title}</title>
     <meta name="description" content={copy.technicalScope} />

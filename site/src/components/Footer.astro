@@ -1,10 +1,10 @@
 ---
 import { alternatePath, type Locale } from '../lib/locale';
-import { siteCopy } from '../lib/site-copy';
+import { blogSiteCopy, siteCopy } from '../lib/site-copy';
 
 interface Props { locale?: Locale; }
 const { locale = 'ko' } = Astro.props;
-const copy = siteCopy[locale];
+const copy = (Astro.url.pathname === alternatePath(locale, 'resume') ? siteCopy : blogSiteCopy)[locale];
 ---
 
 <footer class="site-footer">

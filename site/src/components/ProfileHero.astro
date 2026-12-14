@@ -1,14 +1,14 @@
 ---
 import ProfileAvatar from './ProfileAvatar.astro';
 import { alternatePath, type Locale } from '../lib/locale';
-import { siteCopy } from '../lib/site-copy';
+import { blogSiteCopy } from '../lib/site-copy';
 
 interface Props {
   locale: Locale;
 }
 
 const { locale } = Astro.props;
-const copy = siteCopy[locale];
+const copy = blogSiteCopy[locale];
 ---
 
 <header class="hero profile-hero">

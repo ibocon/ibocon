@@ -4,17 +4,18 @@ import Favicon from '../../components/Favicon.astro';
 import Footer from '../../components/Footer.astro';
 import Header from '../../components/Header.astro';
 import { absoluteLocaleUrl } from '../../lib/locale';
-import { siteCopy } from '../../lib/site-copy';
+import { blogAuthorName, blogSiteCopy } from '../../lib/site-copy';
 import '../../styles/global.css';
 
 const locale = 'en';
-const copy = siteCopy[locale];
+const copy = blogSiteCopy[locale];
 ---
 
 <!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
+    <meta name="author" content={blogAuthorName} />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>{copy.editorialTitle} | {copy.brandName}</title>
     <meta name="description" content={copy.editorialDescription} />
@@ -29,7 +30,7 @@ const copy = siteCopy[locale];
     <Header locale={locale} page="editorial" />
     <main class="container prose static-page">
       <h1>Editorial policy</h1>
-      <p>{copy.brandName} is a personal technical publication operated by Yegun Kim (김예건).</p>
+      <p>{copy.brandName} is a personal technical publication operated by {copy.ownerName}.</p>
       <h2>Source attribution and migration</h2>
       <p>Posts previously published on Tistory retain their original-source links. New and expanded posts are published here, and meaningful differences in facts or links are disclosed in update information.</p>
       <h2>Corrections and updates</h2>
