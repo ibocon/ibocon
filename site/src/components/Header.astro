@@ -1,11 +1,11 @@
 ---
 import { alternatePath, localeNames, locales, type Locale, type LocalizedPage } from '../lib/locale';
-import { siteCopy } from '../lib/site-copy';
+import { blogSiteCopy, siteCopy } from '../lib/site-copy';
 import ProfileAvatar from './ProfileAvatar.astro';
 
 interface Props { locale?: Locale; page?: LocalizedPage; }
 const { locale = 'ko', page = 'home' } = Astro.props;
-const copy = siteCopy[locale];
+const copy = (page === 'resume' ? siteCopy : blogSiteCopy)[locale];
 const localeOptions = locales.map((target) => ({
   locale: target,
   name: localeNames[target],

@@ -18,12 +18,12 @@ describe('Blog trust surface', () => {
     // Then
     expect(existsSync(aboutPath)).toBe(true);
     expect(existsSync(editorialPath)).toBe(true);
-    expect(aboutHtml).toContain('김예건 엔지니어링 노트');
-    expect(aboutHtml).toContain('김예건');
+    expect(aboutHtml).toContain('ibocon 엔지니어링 노트');
+    expect(aboutHtml).toContain('ibocon이 글의 발행');
     expect(aboutHtml).toContain('발행, 정정, 갱신');
     expect(aboutHtml).toContain('/editorial-policy/');
     expect(aboutHtml).toContain('운영자와 콘텐츠 책임');
-    expect(editorialHtml).toContain('김예건 엔지니어링 노트');
+    expect(editorialHtml).toContain('ibocon 엔지니어링 노트');
     expect(editorialHtml).toContain('원문 출처와 이관');
   });
 

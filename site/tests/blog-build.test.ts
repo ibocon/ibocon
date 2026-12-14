@@ -1,8 +1,40 @@
 import { describe, it, expect } from 'vitest';
-import { existsSync, readFileSync } from 'node:fs';
+import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 
 describe('Astro Blog Static Build Verification', () => {
+  it('uses the blog alias in rendered author details, metadata and the shared feed', () => {
+    const distDir = resolve(process.cwd(), 'dist');
+    const paths = readdirSync(distDir, { recursive: true, encoding: 'utf8' })
+      .filter((path) => path.endsWith('index.html'));
+    const rss = readFileSync(resolve(distDir, 'rss.xml'), 'utf8');
+    const [channel, ...items] = rss.split('<item>');
+    expect(channel).toContain('<dc:creator>ibocon</dc:creator>');
+    expect(items.length).toBeGreaterThan(0);
+
+    for (const item of items) {
+      expect(item).toContain('<dc:creator>ibocon</dc:creator>');
+      const postLink = item.match(/<link>([^<]+)<\/link>/)?.[1];
+      expect(postLink).toBeDefined();
+      const postPath = new URL(postLink!).pathname;
+      const html = readFileSync(resolve(distDir, `.${postPath}`, 'index.html'), 'utf8');
+      expect(html).toMatch(/<a class="post-author" rel="author" href="\/about\/">[^]*?<span>ibocon<\/span>\s*<\/a>/);
+      const structured = html.match(/<script type="application\/ld\+json">([^]*?)<\/script>/)?.[1];
+      expect(JSON.parse(structured ?? 'null')).toMatchObject({
+        '@type': 'BlogPosting',
+        author: { name: 'ibocon', url: 'https://blog.botanicsoft.com/about/' },
+      });
+    }
+
+    const blogPages = paths.filter((path) => !path.split(/[/\\]/).includes('resume'));
+    for (const path of blogPages) {
+      const html = readFileSync(resolve(distDir, path), 'utf8');
+      if (html.includes('<meta http-equiv="refresh"')) continue;
+      expect(html).toContain('<meta name="author" content="ibocon">');
+      expect(html).toMatch(/<footer class="site-footer">[^]*?<p>© \d{4} ibocon\./);
+    }
+  });
+
   it('Given_BuiltPost_When_Inspected_Then_ReferencesReadableDesignCss', () => {
     // Given
     const distDir = resolve(process.cwd(), 'dist');

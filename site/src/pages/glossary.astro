@@ -6,10 +6,10 @@ import Header from '../components/Header.astro';
 import glossary from '../data/glossary.json';
 import { getPublishedPosts } from '../lib/blog-posts';
 import { collectGlossaryUsage } from '../lib/glossary-usage';
-import { siteCopy } from '../lib/site-copy';
+import { blogAuthorName, blogSiteCopy } from '../lib/site-copy';
 import '../styles/global.css';
 
-const copy = siteCopy.ko;
+const copy = blogSiteCopy.ko;
 const canonical = new URL('/glossary/', 'https://blog.botanicsoft.com').toString();
 const posts = await getPublishedPosts();
 const usage = collectGlossaryUsage(
@@ -27,6 +27,7 @@ const groups = glossary.categories.map((category) => ({
 <html lang="ko">
   <head>
     <meta charset="UTF-8" />
+    <meta name="author" content={blogAuthorName} />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>{copy.glossaryTitle} | {copy.brandName}</title>
     <meta name="description" content={copy.glossaryDescription} />

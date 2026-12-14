@@ -22,7 +22,7 @@ describe('Blog locale surface', () => {
     englishTrustRoutes.forEach((route) => expect(existsSync(route)).toBe(true));
     expect(koreanAbout).toContain('<html lang="ko"');
     expect(englishAbout).toContain('<html lang="en"');
-    expect(englishAbout).toContain('Yegun Kim (김예건)');
+    expect(englishAbout).toContain('ibocon manages publication');
     expect(koreanResume).toContain('<html lang="ko"');
     expect(englishResume).toContain('<html lang="en"');
     expect(englishResume).toContain('Yegun Kim Resume');
@@ -52,7 +52,7 @@ describe('Blog locale surface', () => {
     // Then
     expect(koreanPost).toContain('<html lang="ko"');
     expect(koreanPost).not.toContain('hreflang="en"');
-    expect(rss).toContain('김예건 엔지니어링 노트');
+    expect(rss).toContain('ibocon 엔지니어링 노트');
     expect(hasEnglishPost).toBe(false);
   });
 });

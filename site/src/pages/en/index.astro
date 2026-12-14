@@ -5,17 +5,18 @@ import Footer from '../../components/Footer.astro';
 import Header from '../../components/Header.astro';
 import ProfileHero from '../../components/ProfileHero.astro';
 import { absoluteLocaleUrl } from '../../lib/locale';
-import { siteCopy } from '../../lib/site-copy';
+import { blogAuthorName, blogSiteCopy } from '../../lib/site-copy';
 import '../../styles/global.css';
 
 const locale = 'en';
-const copy = siteCopy[locale];
+const copy = blogSiteCopy[locale];
 ---
 
 <!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
+    <meta name="author" content={blogAuthorName} />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>{copy.brandName} | BotanicSoft</title>
     <meta name="description" content={copy.technicalScope} />

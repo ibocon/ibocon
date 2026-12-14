@@ -41,9 +41,9 @@ https://example.com
 로컬 스토리지는 다음과 같이 전역 객체 window 를 통해서 사용할 수 있습니다.
 
 ```javascript
-window.localStorage.setItem('name', 'Yegun Kim');
+window.localStorage.setItem('name', 'ibocon');
 // 전역 객체 window 는 생략 가능합니다.
-localStorage.setItem('name', 'Yegun Kim');
+localStorage.setItem('name', 'ibocon');
 localStorage.getItem('name');
 ```
 
@@ -52,9 +52,9 @@ localStorage.getItem('name');
 세션 스토리지는 다음과 같이 전역 객체 window 를 통해서 사용할 수 있습니다.
 
 ```javascript
-window.sessionStorage.setItem('name', 'Yegun Kim');
+window.sessionStorage.setItem('name', 'ibocon');
 // 전역 객체 window 는 생략 가능합니다.
-sessionStorage.setItem('name', 'Yegun Kim');
+sessionStorage.setItem('name', 'ibocon');
 sessionStorage.getItem('name');
 ```
 
