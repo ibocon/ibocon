@@ -1,6 +1,6 @@
 <!-- 1. Header Banner -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2E90FA,100:512BD4&height=180&section=header&text=Yegun%20Kim&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%7C%20.NET%20and%20Distributed%20Systems&descAlignY=60&descAlign=50" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2E90FA,100:512BD4&height=180&section=header&text=ibocon&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%7C%20.NET%20and%20Distributed%20Systems&descAlignY=60&descAlign=50" alt="ibocon" width="100%"/>
 </div>
 
 <!-- 2. Typing Intro -->
@@ -108,9 +108,7 @@
 | **nemonic Desktop** | [상세 기술서](./resume/project-nemonic-desktop.md) | Windows 스마트 메모 프린터 클라이언트 | 8년 라이프사이클 관리, GDI 누수 진단 및 .NET 9 현대화 |
 | **Lithium** | [상세 기술서](./resume/project-lithium.md) | FINECUBE 컬러 라벨 모바일 앱 | BLE 동기화 경합 해소, targetSdk 34 마이그레이션 |
 
-> 📄 **전체 이력서 원본 (SoT)**: [김예건 마스터 이력서 (resume-yegun-kim.md)](./resume/resume-yegun-kim.md)  
 > 🗂️ **41개 저장소별 기술 보고서**: [41개 레포지토리 종합 색인 (resume/README.md)](./resume/README.md)  
-> 🌐 **공식 Notion 배포 뷰어**: [Notion 이력서 웹 링크](https://app.notion.com/p/3dd475218675811299b0e3d6b2baa43d)
 
 ---
 
