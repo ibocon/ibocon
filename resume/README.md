@@ -2,7 +2,7 @@
 
 > **엔지니어**: 김예건 ([@ibocon](https://github.com/ibocon) / `wlfka102@gmail.com`)  
 > **운영 원칙**: **로컬 Markdown 파일이 원천(Single Source of Truth, SoT)**이며, Notion은 웹 배포 및 공유를 위한 뷰어로 운영됩니다.  
-> **동기화 Notion URL**: [📄 이력서 — 김예건](https://app.notion.com/p/3dd475218675811299b0e3d6b2baa43d)  
+> **동기화 Notion URL**: 📄 이력서 — 김예건\
 > **GitHub 프로필 README**: [github.com/ibocon](https://github.com/ibocon)  
 > **보관 폴더**: `C:\Source\BotanicSoft\Peony\resume/`  
 
@@ -14,7 +14,7 @@ Notion 각 페이지의 최신 본문과 1:1로 일치하는 로컬 마크다운
 
 | 구분 | 파일 링크 (Local SoT) | 대응 Notion 페이지 (10대 단일 책임 도메인 · 22개 하위 페이지) | 페이지 ID / 링크 |
 |:---:|---|---|---|
-| **메인 이력서** | [`resume-yegun-kim.md`](./resume-yegun-kim.md) | **📄 이력서 — 김예건** (루트 메인 · 10대 도메인 허브 5-Block 아키텍처 포함) | [`3dd47521...`](https://app.notion.com/p/3dd475218675811299b0e3d6b2baa43d) |
+| **메인 이력서** | `resume-yegun-kim.md` | **📄 이력서 — 김예건** (루트 메인 · 10대 도메인 허브 5-Block 아키텍처 포함) |  |
 | **이력서 탐색 목차** | [`resume-document-index.md`](./resume-document-index.md) | **00. 이력서 탐색 목차** (메인 이력서의 자식 · 핵심 프로젝트와 10대 도메인 진입점) | [`3fc47521...`](https://app.notion.com/p/3fc47521867581faa5c7d619956da617) |
 | **상세 프로젝트 1** | [`project-monolith.md`](./project-monolith.md) | **🧱 02.01. 클라우드 프린팅 모노레포 백엔드 및 API 게이트웨이** | [`3dd4752186758105...`](https://app.notion.com/p/3dd4752186758105801dea0310df86f5) |
 | **상세 프로젝트 2** | [`project-argon.md`](./project-argon.md) | **☸️ 04.01. 온프레미스 Kubernetes 클러스터 구축 및 GitOps 운영** | [`3dd4752186758104...`](https://app.notion.com/p/3dd4752186758104a1e1d8e1f9174433) |
