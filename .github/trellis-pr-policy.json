@@ -1,0 +1,8 @@
+{
+  "version": "ibocon-pr-1",
+  "checkRunName": "Trellis CI",
+  "waitMinutes": 15,
+  "checks": [
+    { "workflow": "Blog PR Verification", "job": "Verify Blog Build", "kind": "ci", "required": true }
+  ]
+}
