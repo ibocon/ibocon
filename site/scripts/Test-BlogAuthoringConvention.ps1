@@ -38,21 +38,45 @@ function Get-FrontMatterValue {
     return $match.Groups['value'].Value.Trim().Trim('"', "'")
 }
 
-function Test-Heading {
-    param([string] $Body, [string] $Heading)
+function Remove-FencedCode {
+    param([string] $Body)
 
-    return [regex]::IsMatch($Body, "(?m)^##\s+$([regex]::Escape($Heading))(\s*:.*)?\s*$")
+    $fences = '(?ms)^ {0,3}(?<fence>(?<marker>[`~])\k<marker>{2,})[^\n]*\n.*?(?:^ {0,3}\k<fence>\k<marker>*[ \t]*$|\z)'
+    return [regex]::Replace(($Body -replace '\r\n', [string][char]10), $fences, '')
+}
+
+function Get-SectionHeadings {
+    param([string] $Prose)
+
+    $pattern = '(?m)^ {0,3}##[ \t]+(?<title>[^\n]+)(?:\n[ \t]*<!--[ \t]*section-role:[ \t]*(?<role>[a-z]+)[ \t]*-->[ \t]*$)?'
+    foreach ($match in [regex]::Matches($Prose, $pattern)) {
+        [pscustomobject]@{
+            Title = $match.Groups['title'].Value.Trim()
+            Role = $match.Groups['role'].Value
+        }
+    }
 }
 
 function Test-RoleHeading {
-    param([string] $Body, [object] $Policy, [string] $Role)
-
+    param([object[]] $Headings, [object] $Policy, [string] $Role)
     $aliases = @($Policy.sectionAliases.$Role)
     if ($aliases.Count -eq 0) {
         throw "blog-authoring-policy-section-alias-missing: $Role"
     }
 
-    return @($aliases | Where-Object { Test-Heading -Body $Body -Heading ([string] $_) }).Count -gt 0
+    foreach ($heading in $Headings) {
+        if ($heading.Role -ne '') {
+            if ($heading.Role -ceq $Role) {
+                return $true
+            }
+            continue
+        }
+        if ($aliases -ccontains ($heading.Title -split '\s*:', 2)[0].TrimEnd()) {
+            return $true
+        }
+    }
+
+    return $false
 }
 
 function Get-PoliteEndingLine {
@@ -132,17 +156,17 @@ foreach ($post in Get-ChildItem -LiteralPath $resolvedBlogRoot -File -Filter '*.
         Add-Violation -Violations $violations -Code 'blog-authoring-description-length-invalid' -Path $post.Name
     }
 
+    $prose = Remove-FencedCode -Body $parts.Body
+    $headings = @(Get-SectionHeadings -Prose $prose)
     $requiredRoles = @($policy.commonSections) + @($policy.articleTypes.$articleType)
     foreach ($role in $requiredRoles) {
-        if (-not (Test-RoleHeading -Body $parts.Body -Policy $policy -Role ([string] $role))) {
+        if (-not (Test-RoleHeading -Headings $headings -Policy $policy -Role ([string] $role))) {
             Add-Violation -Violations $violations -Code 'blog-authoring-required-section-missing' -Path "$($post.Name)#$role"
         }
     }
 
     if ($null -ne $policy.PSObject.Properties['readingTime']) {
         # 코드 블록(mermaid 포함)은 읽는 글이 아니라 참고 자료라서 분량에서 뺀다.
-        # CRLF 파일에서는 줄 끝 `$`가 `\r` 앞에서 맞지 않아 코드 블록이 남으므로 줄바꿈을 먼저 통일한다.
-        $prose = [regex]::Replace(($parts.Body -replace '\r\n', "`n"),'(?ms)^[ 	]*(?<fence>`{3,}|~{3,}).*?^[ 	]*\k<fence>[ 	]*$', '')
         $charCount = ($prose -replace '\s', '').Length
         $charLimit = [int] $policy.readingTime.maxMinutes * [int] $policy.readingTime.charsPerMinute
         if ($charCount -gt $charLimit) {
@@ -158,9 +182,8 @@ foreach ($post in Get-ChildItem -LiteralPath $resolvedBlogRoot -File -Filter '*.
 
     if ($null -ne $policy.PSObject.Properties['forbiddenPhrases']) {
         # 조사 경로와 문서 이력은 독자의 판단에 쓰이지 않는다. 코드 블록은 참고 자료라서 뺀다. 문장은 출력하지 않고 code만 보고한다.
-        $proseForPhrases = [regex]::Replace($parts.Body, '(?ms)^[ 	]*(?<fence>`{3,}|~{3,}).*?^[ 	]*\k<fence>[ 	]*$', '')
         foreach ($phrase in @($policy.forbiddenPhrases)) {
-            if ([regex]::IsMatch($proseForPhrases, [string] $phrase.pattern)) {
+            if ([regex]::IsMatch($prose, [string] $phrase.pattern)) {
                 Add-Violation -Violations $violations -Code 'blog-authoring-forbidden-phrase' -Path "$($post.Name)#$($phrase.code)"
             }
         }

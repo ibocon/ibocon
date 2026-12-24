@@ -36,6 +36,49 @@ $Body
         }
     }
 
+    Context '독자가 읽는 제목과 필수 섹션 역할' {
+        BeforeAll {
+            $script:tutorial = @'
+## 구성이 바뀌어도 같은 검사 명령을 실행한다
+<!-- section-role: summary -->
+
+## 작업 디렉터리에서 설정 파일을 확인한다
+<!-- section-role: preparation -->
+
+## 검사 명령에 설정 파일을 전달한다
+<!-- section-role: steps -->
+
+## 종료 코드가 0인지 확인한다
+<!-- section-role: validation -->
+
+## 설정을 읽지 못하면 실행 위치를 확인한다
+<!-- section-role: troubleshooting -->
+
+## 설정을 고친 뒤 같은 검사를 다시 실행한다
+<!-- section-role: closing -->
+'@
+        }
+
+        It '제목과 별개로 표시한 사용법 글의 역할을 인식한다' {
+            $result = Invoke-GuardFixture -ArticleType tutorial -Body $script:tutorial
+            $result.ExitCode | Should -Be 0
+        }
+
+        It '코드 예시에만 있는 역할은 본문 역할로 인정하지 않는다' {
+            $body = $script:tutorial -replace '(?m)^<!-- section-role: validation -->\r?\n', ''
+            $body += @'
+
+~~~~markdown
+## 예시 제목
+<!-- section-role: validation -->
+~~~~~
+'@
+            $result = Invoke-GuardFixture -ArticleType tutorial -Body $body
+            $result.ExitCode | Should -Be 1
+            $result.Output | Should -Match 'blog-authoring-required-section-missing: sample-post\.md#validation'
+        }
+    }
+
     It 'Given_AConformingConceptPost_When_Guarded_Then_Passes' {
         $result = Invoke-GuardFixture -Body @'
 ## 핵심 요약: 어떤 위험을 막고 무엇을 확인하나

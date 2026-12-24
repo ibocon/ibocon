@@ -50,4 +50,6 @@ pwsh -NoProfile -File site/scripts/Test-BlogPresentationConvention.ps1
 
 ## 사람 검토 경계
 
+렌더링된 목차에서 각 제목으로 읽을 곳을 고를 수 있는지, 링크가 제목으로 이동하는지 확인한다. 제목 문구는 [섹션 제목과 목록](blog-authoring.md#섹션-제목과-목록)을 따른다.
+
 여백이 충분해 보이는지, 그림 글자가 읽히는지는 이 검사가 판정하지 않는다. 가이드의 화면 검토 체크리스트를 localhost 화면에서 사람이 확인한다.
